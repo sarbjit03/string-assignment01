@@ -123,7 +123,3 @@
 # name="hello python"
 # print(name.join("f"))
 
-
-name=(1,2,3,4,5,5)
-
-print(name.count(5))
